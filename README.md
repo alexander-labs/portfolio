@@ -115,6 +115,8 @@ Exploring history, philosophy, culture, and the human stories behind ideas.
 - Plato’s Republic and the Good Life (CLA 84), Stanford Continuing Studies (Summer 2026) [📝 Final Exam Essays](/writing/Plato's%20Republic%20Final%20Exam.pdf) 📸 [1](https://github.com/alexander-labs/portfolio/blob/main/humanities/plato-republic-1.JPEG) [2](https://github.com/alexander-labs/portfolio/blob/main/humanities/plato-republic-2.JPEG)
 - American Society For The Prevention Of Cruelty To Animals, Petitioner V. Colossal Biosciences Inc., Respondent (May 2026) [📝](/writing/AMERICAN%20SOCIETY%20FOR%20THE%20PREVENTION%20OF%20CRUELTY%20TO%20ANIMALS%20PETITIONER%20v.%20COLOSSAL%20BIOSCIENCES%20INC.%20RESPONDENT.pdf) [🎥](https://youtu.be/hHAGVChePIE)
 - America as an Example of How a Revolution Can Have a Lasting Impact [📝](/humanities/America%20as%20an%20Example%20of%20How%20a%20Revolution%20Can%20Have%20a%20Lasting%20Impact.pdf)
+- Hamdan v. Rumsfeld (2006): Limits on Presidential Power to Create Military Commissions under the UCMJ and Geneva Conventions [📝](/humanities/Hamdan%20v%20Rumsfeld%202006.pdf)
+- Haiti’s Crippling Ransom: The Debt of Freedom Twice Over – France’s Independence Indemnity and Its Lasting Economic Impact [📝](/humanities/Haiti's%20Crippling%20Ransom%20-%20The%20Debt%20of%20Freedom%20Twice%20Over.pdf)
 - Pulitzer Local Letters for Global Change (2025) [📝](/research-and-creative-works/pulitzer-local-letters-for-global-change-2025.pdf)
 - Diary Entries of Al-Biruni (973–1048 CE) – Persian scholar and polymath [📝](/humanities/Diary%20Entries%20of%20Al-Biruni%20(973–1048%20CE)%20–%20Persian%20scholar%20and%20polymath.pdf)
 - Podcast - Building Collapse
