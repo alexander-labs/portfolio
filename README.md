@@ -110,6 +110,7 @@ Interested in exploring science — trying different events, building things, an
 
 Exploring history, philosophy, culture, and the human stories behind ideas.
 
+- Personal Essay: "Quantum Chinese Checkers: Keeping Liberty Alive"
 - Defending Democracy - Pericles and Powell Comparative Oratory Analysis [📝](/humanities/Defending%20Democracy%20-%20Pericles%20and%20Powell%20Comparative%20Oratory%20Analysis.pdf)
 - Sea Spray Lane Six-Alarm Condominium Fire: Investigative Journalism on the August 2026 Blaze, Resident Displacement, Alleged Cause, and City Response [📝](/writing/Sea%20Spray%20Condo%20Fire%20Investigative%20Journalism.pdf)
 - Honors Language Arts 8: Nonfiction Writing and Exposition (Sept to June 2026) [Syllabus](https://data.artofproblemsolving.com/images/academy/syllabi/Level-8-Syllabus.pdf)
