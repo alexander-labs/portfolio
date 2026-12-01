@@ -110,7 +110,7 @@ Interested in exploring science — trying different events, building things, an
 
 Exploring history, philosophy, culture, and the human stories behind ideas.
 
-- 📝 [Defending Democracy - Pericles and Powell Comparative Oratory Analysis](/writing/Defending%20Democracy%20-%20Pericles%20and%20Powell%20Comparative%20Oratory%20Analysis.pdf)
+- 📝 [Defending Democracy - Pericles and Powell Comparative Oratory Analysis](/humanities/Defending%20Democracy%20-%20Pericles%20and%20Powell%20Comparative%20Oratory%20Analysis.pdf)
 - Honors Language Arts 8: Nonfiction Writing and Exposition (Sept to June 2026) [Syllabus](https://data.artofproblemsolving.com/images/academy/syllabi/Level-8-Syllabus.pdf)
 - 📝 Plato’s Republic and the Good Life (CLA 84), Stanford Continuing Studies (Summer 2026) [Final Exam Essays](/writing/Plato's%20Republic%20Final%20Exam.pdf) 📸 [1](https://github.com/alexander-labs/portfolio/blob/main/humanities/plato-republic-1.JPEG) [2](https://github.com/alexander-labs/portfolio/blob/main/humanities/plato-republic-2.JPEG)
 - American Society For The Prevention Of Cruelty To Animals, Petitioner V. Colossal Biosciences Inc., Respondent (May 2026) [📝](/writing/AMERICAN%20SOCIETY%20FOR%20THE%20PREVENTION%20OF%20CRUELTY%20TO%20ANIMALS%20PETITIONER%20v.%20COLOSSAL%20BIOSCIENCES%20INC.%20RESPONDENT.pdf) [🎥](https://youtu.be/hHAGVChePIE)
