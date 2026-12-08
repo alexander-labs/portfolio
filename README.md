@@ -8,6 +8,8 @@ This is my collection of projects and passions — from coding and math to speec
 ## 🧮 Math
 Exploring interesting math problems, proofs, competitions, and courses.
 
+- December 2026 — [Sums of Two Squares](/math/2026-12-06-sums-of-two-squares.pdf)
+- November 2026 — [Pythagorean Triples](/math/2026-11-29-pythagorean-triples.pdf)
 - November 2026 — [Fermat's Little Theorem](/math/2026-11-15-fermats-little-theorem.pdf)
 - November 2026 — [Modular Multiplication and Division](/math/2026-11-06-modular-multiplication-and-division.pdf)
 - October 2026 — [Congruences and Modular Arithmetic](/math/2026-10-29-congruences-and-modular-arithmetic.pdf)
